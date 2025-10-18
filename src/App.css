@@ -1,0 +1,9 @@
+.appContainer{
+    background: #ececec;
+    height: 100vh;
+}
+/* dark mode */
+.appContainer.dark{
+    background: #252323;
+  
+}
